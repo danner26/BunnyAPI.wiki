@@ -51,6 +51,8 @@ Added data to table [ { signon_realm: 'https://www.facebook.com/',
     username_value: 'USERNAME',
     password_value: 'Unencrypted_Password' } ]
 ```
+15. Check the database! `mysql -u root -p`
+16. `use bunnyapi; select * from chrome_data;`
 
 #### If all is **NOT** working
 13. Well, make sure you have all prerequisets installed, and please go over the steps again. Please, try the steps again and watch closely for errors. Most errors will tell you exactly what is wrong (like missing modules or a missing file ex. db_conf.js)
