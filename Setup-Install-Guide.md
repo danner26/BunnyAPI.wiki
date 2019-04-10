@@ -1,4 +1,4 @@
-## This guide was setup and tested using the following prerequisites:
+### This guide was setup and tested using the following prerequisites:
 * Node v10.15.3
 * NPM v6.9.0
 * forever v0.15.3
@@ -6,11 +6,11 @@
 * An open port on 4000, and 4001
 
 ### Built and tested on the following virtualized machine:
-###### * Virtualization: xen
-###### * Operating System: CentOS Linux 7 (Core)
-###### * CPE OS Name: cpe:/o:centos:centos:7
-###### * Kernel: Linux 3.10.0-957.10.1.el7.x86_64
-###### * Architecture: x86-64
+* Virtualization: xen
+* Operating System: CentOS Linux 7 (Core)
+* CPE OS Name: cpe:/o:centos:centos:7
+* Kernel: Linux 3.10.0-957.10.1.el7.x86_64
+* Architecture: x86-64
 
 Follow these steps during setup:
 1. run: `mkdir -p /var/www/`
