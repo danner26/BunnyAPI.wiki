@@ -32,4 +32,4 @@ module.exports = {
 8. Start the server and watch the logs `cd /var/www/BunnyAPI && ./start-bunny.sh`
 9. Grab the output of the logs and make sure it is running `cat /var/www/BunnyAPI/backend/logs/API/API.log`
 #### If all is working
-10. Tail the file, and run the script to test `tail -f /var/www/bunny-api/backend/logs/API/API.log`
+10. Tail the file, and run the script to test `tail -f /var/www/BunnyAPI/backend/logs/API/API.log`
