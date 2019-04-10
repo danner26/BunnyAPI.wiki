@@ -33,7 +33,7 @@ module.exports = {
 
 ### Setup the SQL tables and users
 8. `cd /var/www/BunnyAPI/docs`
-9. We recommend you change the API user passwords in the `post.sql` file
+9. We recommend you change the API user passwords in the `post.sql` file.. For the `bunny_write` user, make sure the password is the same as step #6's password!
 10. Run the setup script as the root user `mysql -u root -p < setup_database.sql`
 
 ### You are ready to start it up!
