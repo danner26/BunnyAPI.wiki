@@ -22,9 +22,10 @@ Follow these steps during setup:
 ```
 module.exports = {
   host: 'localhost',
-  user: 'bunny_write',
-  password: 'sVMPx32ZuG?7',
-  database: 'bunnyapi',
-  secret: 'DZErK?TGt$Ehu+4bJ4W^Sc_acW=GH-Q9Fu&MUK$cx!Wn7',
+  user: 'USERNAME',
+  password: 'PASSWORD',
+  database: 'DB_NAME',
+  secret: 'SECRET_KEY',
 };
 ```
+7. 
