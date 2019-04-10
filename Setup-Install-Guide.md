@@ -19,10 +19,10 @@ Follow these steps during setup:
 4. Install node modules `cd bunny-api/backend/ && npm install`
 5. Make your config file `touch /var/www_conf/bunny-api/db_conf.js`
 6. Add the following to your config file
-`module.exports = {`
-  `host: 'localhost',`
-  `user: 'bunny_write',`
-  `password: 'sVMPx32ZuG?7',`
-  `database: 'bunnyapi',`
-  `secret: 'DZErK?TGt$Ehu+4bJ4W^Sc_acW=GH-Q9Fu&MUK$cx!Wn7',`
-`};`
+```module.exports = {
+  host: 'localhost',
+  user: 'bunny_write',
+  password: 'sVMPx32ZuG?7',
+  database: 'bunnyapi',
+  secret: 'DZErK?TGt$Ehu+4bJ4W^Sc_acW=GH-Q9Fu&MUK$cx!Wn7',
+};```
