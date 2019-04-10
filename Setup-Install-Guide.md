@@ -15,9 +15,9 @@
 Follow these steps during setup:
 1. run: `mkdir -p /var/www/`
 2. run `mkdir -p /var/www_conf/bunny-api`
-3. Clone the repo into **/var/www** `cd /var/www/ && git clone https://github.com/danner26/bunny-api.git`
+3. Clone the repo into **/var/www** `cd /var/www/ && git clone https://github.com/danner26/BunnyAPI.git`
 4. Install node modules `cd bunny-api/backend/ && npm install`
-5. Make your config file `touch /var/www_conf/bunny-api/db_conf.js`
+5. Make your config file `touch /var/www_conf/BunnyAPI/db_conf.js`
 6. Add the following to your config file
 ```
 module.exports = {
